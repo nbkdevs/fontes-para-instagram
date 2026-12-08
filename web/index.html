@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fontes para Bio: letras e contador de limite</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icons/icon48.png">
+</head>
+<body class="web">
+<header class="top">
+  <img src="icons/icon48.png" alt="" width="28" height="28">
+  <div>
+    <h1>Fontes para Bio</h1>
+    <p class="sub">Letras diferentes + contador de nome e bio</p>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button type="button" role="tab" data-tab="estilos" aria-selected="true">Estilos</button>
+  <button type="button" role="tab" data-tab="perfil" aria-selected="false">Perfil <span id="fitBadge" class="badge ok">ok</span></button>
+  <button type="button" role="tab" data-tab="normal" aria-selected="false">Normal</button>
+</nav>
+
+<main>
+<section id="tab-estilos" class="panel">
+  <div class="field">
+    <input id="inp" type="text" maxlength="200" placeholder="Digite seu nome ou frase" autocomplete="off" autofocus>
+    <button id="clear" type="button" class="ghost" aria-label="Limpar" hidden>×</button>
+  </div>
+  <div id="cats" class="chips" role="tablist"></div>
+  <ul id="results" class="results" aria-live="polite"></ul>
+</section>
+
+<section id="tab-perfil" class="panel" hidden>
+  <div class="profile" aria-label="Prévia do perfil">
+    <div class="avatar" aria-hidden="true"></div>
+    <div class="stats"><b>48</b> posts <b>1.250</b> seguidores <b>310</b> seguindo</div>
+    <div id="pvName" class="pv-name">Seu nome</div>
+    <div id="pvBio" class="pv-bio">Sua bio aparece aqui</div>
+  </div>
+  <label class="lbl" for="igName">Nome <span id="nameCount" class="count">0/30</span></label>
+  <input id="igName" type="text" autocomplete="off" placeholder="Nome que aparece no perfil">
+  <label class="lbl" for="igBio">Bio <span id="bioCount" class="count">0/150</span></label>
+  <textarea id="igBio" rows="4" placeholder="Escreva ou cole sua bio"></textarea>
+  <p id="fitMsg" class="hint">Letras estilizadas (cursiva, gótica, negrito) contam 2 caracteres cada.</p>
+  <p class="hint muted">O @ (nome de usuário) não aceita letras diferentes; use no nome e na bio.</p>
+  <div class="row">
+    <button id="copyName" type="button">Copiar nome</button>
+    <button id="copyBio" type="button">Copiar bio</button>
+  </div>
+</section>
+
+<section id="tab-normal" class="panel" hidden>
+  <label class="lbl" for="styled">Texto estilizado</label>
+  <textarea id="styled" rows="3" placeholder="Cole aqui, ex.: ꧁ 𝓐𝓷𝓪 𝓒𝓵𝓪𝓻𝓪 ꧂"></textarea>
+  <label class="check"><input id="strip" type="checkbox"> Remover símbolos e emojis</label>
+  <label class="lbl" for="plain">Texto normal</label>
+  <textarea id="plain" rows="3" readonly placeholder="O texto normal aparece aqui"></textarea>
+  <div class="row"><button id="copyPlain" type="button">Copiar</button></div>
+</section>
+</main>
+<footer class="foot">Funciona offline · nada é enviado · não afiliado ao Instagram</footer>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="styles-data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
