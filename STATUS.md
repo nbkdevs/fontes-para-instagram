@@ -14,3 +14,10 @@ Local checks: `node --test` 5 pass (manifests, no site mention in code, no remot
 Chrome UI test of the packaged extension (Edge and Firefox builds) 9/9 checks, no console errors; docker build + run: /healthz ok, CSP header, page 200, UI test 2/2.
 Listing copy: listings/EXTENSION_STORES.md · Privacy: PRIVACY.md · Graphics: store-graphics/.
 Rebuild: `python3 tools/build.py`, screenshots `node ../_tools/ext-test.mjs && python3 tools/store_shots.py`.
+
+## Store/registry submissions (Dec 8, 2026)
+- RubyGems: https://rubygems.org/gems/espaco-invisivel (Live)
+- Packagist: https://packagist.org/packages/fontedeletra/nomes-personalizados (Live)
+- Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/fontes-para-bio/ (Pending Review)
+- Edge Add-ons: store ID 0RDCK9GPR27J (Pending Review)
+- Chrome Web Store theme: https://chromewebstore.google.com/detail/haeihemkpabhadkelpcggfoaahanmkec (Pending Review)
