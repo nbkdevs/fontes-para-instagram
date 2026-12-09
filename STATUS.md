@@ -33,4 +33,5 @@ Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
 | 20 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/fontes-para-instagram | yes | nofollow |
 
 Checked, nothing for this page: Artifact Hub (no results), Ecosyste.ms Repos (404 for nbkdevs/fontes-para-instagram).
-Client sheet totals: 53 platform rows = 51 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 24 (rows 17-40).
