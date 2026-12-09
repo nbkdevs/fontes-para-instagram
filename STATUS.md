@@ -26,3 +26,11 @@ Rebuild: `python3 tools/build.py`, screenshots `node ../_tools/ext-test.mjs && p
 - Row 3 Edge Add-ons: Live. Public URL https://microsoftedge.microsoft.com/addons/detail/hogemfadlpnghofibkneeeciilimjkpo (from Microsoft's "successfully published" email of 8 Dec, 1:45 PM PKT). Site links: publisher "NBK Apps" -> /fontes-de-letras/fontes-para-instagram/ (no rel = dofollow); "privacy policy" -> /sobre-nos/politica-de-privacidade/ (rel="noopener noreferrer"). Client sheet F3/G3 updated.
 - Row 4 Firefox (AMO): still Pending Review. Public page returns 404 and there is no approval email yet (only the submission email).
 Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
+
+## Auto-indexed pages added (9 Dec 2026, PKT)
+| Sheet row | Platform | Item URL | Site link -> /fontes-de-letras/fontes-para-instagram/ | rel |
+|---|---|---|---|---|
+| 20 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/fontes-para-instagram | yes | nofollow |
+
+Checked, nothing for this page: Artifact Hub (no results), Ecosyste.ms Repos (404 for nbkdevs/fontes-para-instagram).
+Client sheet totals: 53 platform rows = 51 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
