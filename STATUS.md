@@ -1,12 +1,12 @@
 # STATUS: fontes-para-instagram (Fonte de Letra softrank, page C)
 
 Target page: https://fontedeletra.com/fontes-de-letras/fontes-para-instagram/ · Client sheet: "Softrank For Itezaz" (Sheet1).
-State: PUBLISHED 8 Dec 2026 (PKT): GitHub and Docker Hub live. Edge and AMO to be submitted in the browser.
+State: PUBLISHED 8 Dec 2026 (PKT). Re-checked 9 Dec 2026: GitHub, Docker Hub and Edge Live. Firefox (AMO) still pending review.
 
 | Sheet row | Platform | Item | Link type | Site link placement | Anchor | Item URL | Status |
 |---|---|---|---|---|---|---|---|
-| 3 | Edge Addons | extension "Fontes para Bio – Letras e Contador de Limite" | Dofollow | manifest homepage_url + website/support fields | (bare URL) | (after submit) | Not submitted |
-| 4 | Mozilla Addons | same extension, Firefox build | Nofollow | manifest homepage_url + AMO homepage/support | (bare URL) | (after submit) https://addons.mozilla.org/firefox/addon/fontes-para-bio/ | Not submitted |
+| 3 | Edge Addons | extension "Fontes para Bio – Letras e Contador de Limite" | Dofollow | manifest homepage_url + website/support fields | (bare URL) | https://microsoftedge.microsoft.com/addons/detail/hogemfadlpnghofibkneeeciilimjkpo | Live |
+| 4 | Mozilla Addons | same extension, Firefox build | Nofollow | manifest homepage_url + AMO homepage/support | (bare URL) | https://addons.mozilla.org/en-US/firefox/addon/fontes-para-bio/ | Pending Review |
 | 9 | Docker Hub | image iamnazzal/fontes-para-instagram:1.0.0 | Dofollow | OCI image.url label + Docker Hub README (1 link) | Fontes para Instagram | https://hub.docker.com/r/iamnazzal/fontes-para-instagram | Live (1.0.0 + latest, overview set) |
 | (GitHub-C, not a sheet row) | GitHub | repo nbkdevs/fontes-para-instagram | Nofollow | README bare URL + brand | Fonte de Letra / bare URL | https://github.com/nbkdevs/fontes-para-instagram | Live (tag v1.0.0) |
 
@@ -18,6 +18,11 @@ Rebuild: `python3 tools/build.py`, screenshots `node ../_tools/ext-test.mjs && p
 ## Store/registry submissions (Dec 8, 2026)
 - RubyGems: https://rubygems.org/gems/espaco-invisivel (Live)
 - Packagist: https://packagist.org/packages/fontedeletra/nomes-personalizados (Live)
-- Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/fontes-para-bio/ (Pending Review)
-- Edge Add-ons: store ID 0RDCK9GPR27J (Pending Review)
-- Chrome Web Store theme: https://chromewebstore.google.com/detail/haeihemkpabhadkelpcggfoaahanmkec (Pending Review)
+- Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/fontes-para-bio/ (Pending Review; public page still 404 on 9 Dec)
+- Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/hogemfadlpnghofibkneeeciilimjkpo (Live, store ID 0RDCK9GPR27J)
+- Chrome Web Store theme: https://chromewebstore.google.com/detail/haeihemkpabhadkelpcggfoaahanmkec (Live)
+
+## Re-check (9 Dec 2026, PKT)
+- Row 3 Edge Add-ons: Live. Public URL https://microsoftedge.microsoft.com/addons/detail/hogemfadlpnghofibkneeeciilimjkpo (from Microsoft's "successfully published" email of 8 Dec, 1:45 PM PKT). Site links: publisher "NBK Apps" -> /fontes-de-letras/fontes-para-instagram/ (no rel = dofollow); "privacy policy" -> /sobre-nos/politica-de-privacidade/ (rel="noopener noreferrer"). Client sheet F3/G3 updated.
+- Row 4 Firefox (AMO): still Pending Review. Public page returns 404 and there is no approval email yet (only the submission email).
+Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
