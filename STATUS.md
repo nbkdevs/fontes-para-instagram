@@ -7,7 +7,7 @@ State: PUBLISHED 8 Dec 2026 (PKT). Re-checked 9 Dec 2026: GitHub, Docker Hub and
 |---|---|---|---|---|---|---|---|
 | 3 | Edge Addons | extension "Fontes para Bio – Letras e Contador de Limite" | Dofollow | manifest homepage_url + website/support fields | (bare URL) | https://microsoftedge.microsoft.com/addons/detail/hogemfadlpnghofibkneeeciilimjkpo | Live |
 | 4 | Mozilla Addons | same extension, Firefox build | Nofollow | manifest homepage_url + AMO homepage/support | (bare URL) | https://addons.mozilla.org/en-US/firefox/addon/fontes-para-bio/ | Pending Review |
-| 9 | Docker Hub | image iamnazzal/fontes-para-instagram:1.0.0 | Dofollow | OCI image.url label + Docker Hub README (1 link) | Fontes para Instagram | https://hub.docker.com/r/iamnazzal/fontes-para-instagram | Live (1.0.0 + latest, overview set) |
+| 9 | Docker Hub | image iamnazzal/fontes-para-instagram:1.0.0 | Nofollow | OCI image.url label + Docker Hub README (1 link) | Fontes para Instagram | https://hub.docker.com/r/iamnazzal/fontes-para-instagram | Live (1.0.0 + latest, overview set) |
 | (GitHub-C, not a sheet row) | GitHub | repo nbkdevs/fontes-para-instagram | Nofollow | README bare URL + brand | Fonte de Letra / bare URL | https://github.com/nbkdevs/fontes-para-instagram | Live (tag v1.0.0) |
 
 Local checks: `node --test` 5 pass (manifests, no site mention in code, no remote code, core); web-ext lint 0 errors/warnings;
@@ -30,17 +30,20 @@ Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
 ## Auto-indexed pages added (9 Dec 2026, PKT)
 | Sheet row | Platform | Item URL | Site link -> /fontes-de-letras/fontes-para-instagram/ | rel |
 |---|---|---|---|---|
-| 20 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/fontes-para-instagram | yes | nofollow |
+| 19 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/fontes-para-instagram | yes | nofollow |
 
 Checked, nothing for this page: Artifact Hub (no results), Ecosyste.ms Repos (404 for nbkdevs/fontes-para-instagram).
 Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
-Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 24 (rows 17-40).
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 25 (rows 16-40, including lib.rs).
 
 ## Re-check (10 Dec 2026, 9:34 AM PKT)
 - Row 4 Firefox (AMO): still Pending Review. Public page still shows "We can't find that page", AMO search does not list it, and there is no approval email (only the 8 Dec submission email).
-Client sheet totals: 39 platform rows = 37 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
 
 ## Re-check (10 Dec 2026, 4:23 PM PKT)
 - Row 4 Firefox (AMO): still Pending Review. Public page still shows "We can't find that page", AMO search does not list it, and there is no approval email for it (the latest Mozilla email, 10 Dec 3:50 PM PKT, is about the Massar extension).
 - Row 9 Docker Hub: the page loads, but the site link "Fontes para Instagram" now has rel="nofollow noopener" (on 9 Dec it was rel="noopener noreferrer"). The sheet's Link Type says Dofollow; not changed.
-Client sheet totals: 39 platform rows = 37 marked Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Of the 37 Live, npm.io (row 15) is broken (404).
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+
+## Change (10 Dec 2026, 4:51 PM PKT, approved by Nazzal)
+- Row 9 Docker Hub: Link Type changed from Dofollow to Nofollow in the client sheet (site link rel="nofollow noopener").
