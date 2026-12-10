@@ -39,3 +39,8 @@ Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4
 ## Re-check (10 Dec 2026, 9:34 AM PKT)
 - Row 4 Firefox (AMO): still Pending Review. Public page still shows "We can't find that page", AMO search does not list it, and there is no approval email (only the 8 Dec submission email).
 Client sheet totals: 39 platform rows = 37 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+
+## Re-check (10 Dec 2026, 4:23 PM PKT)
+- Row 4 Firefox (AMO): still Pending Review. Public page still shows "We can't find that page", AMO search does not list it, and there is no approval email for it (the latest Mozilla email, 10 Dec 3:50 PM PKT, is about the Massar extension).
+- Row 9 Docker Hub: the page loads, but the site link "Fontes para Instagram" now has rel="nofollow noopener" (on 9 Dec it was rel="noopener noreferrer"). The sheet's Link Type says Dofollow; not changed.
+Client sheet totals: 39 platform rows = 37 marked Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Of the 37 Live, npm.io (row 15) is broken (404).
