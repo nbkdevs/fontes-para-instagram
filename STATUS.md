@@ -35,3 +35,7 @@ Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
 Checked, nothing for this page: Artifact Hub (no results), Ecosyste.ms Repos (404 for nbkdevs/fontes-para-instagram).
 Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
 Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 24 (rows 17-40).
+
+## Re-check (10 Dec 2026, 9:34 AM PKT)
+- Row 4 Firefox (AMO): still Pending Review. Public page still shows "We can't find that page", AMO search does not list it, and there is no approval email (only the 8 Dec submission email).
+Client sheet totals: 39 platform rows = 37 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
