@@ -85,3 +85,13 @@ Proposed fixes (need Nazzal's approval; none done):
 - Edge: the publisher name "NBK Apps" is the account name and can't be changed per listing. Optionally set the privacy URL to the GitHub PRIVACY.md so the extra link doesn't go to /sobre-nos/.
 - Packagist: nothing to change without a new release; README not displayed.
 - Rows whose anchors are fixed labels (Homepage, Home page, Package homepage, Website, bare URL) can't be changed.
+
+## New links for page C (11 Dec 2026, PKT, approved by Nazzal)
+Page C was the weakest (4 rows, one dofollow link with anchor "NBK Apps"). Two new assets, distinct from the extension and Docker image, each with a single link to https://fontedeletra.com/fontes-de-letras/fontes-para-instagram/.
+
+| Sheet row | Platform | Item | Link type | Anchor | rel (verified) | Item URL | Status |
+|---|---|---|---|---|---|---|---|
+| 26 | Hugging Face Space (DA 85 / DR 91) | static Space "Montador de Bio para Instagram" (multi-line bio builder: 5 templates, per-line style and marker, 150-char counter with styled letters = 2). Source: spaces/bio-builder/ | Dofollow | "fontes para bio do Instagram" (page footer, inside the Space's iframe page; README Links section has the same anchor) | none (dofollow), checked on the rendered page | https://huggingface.co/spaces/iamnazzal/montador-bio-instagram | Live |
+| 27 | ClawHub (DA 35 / DR 83) | instruction-only skill `fontes-para-instagram` 1.0.0 (Instagram bio/name writing with Unicode offset table and limit counting). Source: skills/fontes-para-instagram/ | Dofollow (same markup as the Massar skill: reference link, rel none) | "Fontes para Instagram" (Reference section; frontmatter homepage = same URL) | to verify once public | https://clawhub.ai/nbkdevs/skills/fontes-para-instagram | Pending Review (published, moderation CLEAN, "pending.publication": hidden until ClawHub's publication check finishes) |
+
+Dofollow basis: the Massar listings on the same platforms (HF Space and ClawHub) render the site link with no rel (checked 11 Dec). Tested the Space with headless Chrome (templates, counter, 0 console errors, desktop + mobile layout).

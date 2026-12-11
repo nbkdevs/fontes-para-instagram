@@ -59,3 +59,8 @@ Não afiliado ao Instagram nem à Meta.
 ## Licença
 
 MIT © Fonte de Letra
+
+## Também disponível
+
+- Montador de bio (Hugging Face Space): https://huggingface.co/spaces/iamnazzal/montador-bio-instagram (fonte em `spaces/bio-builder/`)
+- Skill para agentes (ClawHub): https://clawhub.ai/nbkdevs/skills/fontes-para-instagram (fonte em `skills/fontes-para-instagram/`)

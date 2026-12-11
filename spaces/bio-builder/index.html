@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montador de Bio para Instagram</title>
+<meta name="description" content="Monte a bio do Instagram linha a linha, com letras diferentes, marcadores e contador de 150 caracteres.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><h1>✨ Montador de Bio</h1><p>Monte sua bio linha a linha e confira se cabe nos 150 caracteres.</p></header>
+<main>
+  <section class="card">
+    <label class="lbl" for="tpl">Modelo</label>
+    <select id="tpl"></select>
+    <div id="lines"></div>
+    <div class="row"><button id="add" type="button" class="ghost">+ Adicionar linha</button><button id="reset" type="button" class="ghost">Limpar tudo</button></div>
+  </section>
+  <section class="card">
+    <div class="lbl">Prévia da bio <span id="count" class="count">0/150</span></div>
+    <div class="profile"><div class="avatar" aria-hidden="true"></div><pre id="preview" class="bio"></pre></div>
+    <p id="msg" class="hint"></p>
+    <button id="copy" type="button" class="primary">Copiar bio</button>
+    <p class="hint muted">Letras estilizadas contam 2 caracteres cada. O @usuario não aceita letras diferentes.</p>
+  </section>
+</main>
+<footer>
+  Precisa de mais estilos para o nome? Veja <a href="https://fontedeletra.com/fontes-de-letras/fontes-para-instagram/" target="_blank">fontes para bio do Instagram</a>.
+  Funciona offline · nada é enviado · não afiliado ao Instagram.
+</footer>
+<div id="toast" class="toast" hidden></div>
+<script src="styles-data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
